@@ -9,7 +9,7 @@ A fun two-player dice game built with **HTML, CSS, and JavaScript**.
 
 ## 📸 Screenshot
 
-> Add a screenshot of the game here.
+> Game Screenshot.png
 
 ## 🎮 How to Play
 
